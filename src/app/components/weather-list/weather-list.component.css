@@ -1,0 +1,15 @@
+  .cold-background {
+        background-image: url('../../../../public/cold.jpg');
+        background-size: cover; 
+        background-position: center center; 
+        background-repeat: no-repeat;  
+  }
+  .hot-background{
+     background-image: url('../../../../public/hot.jpg');
+        background-size: cover; 
+        background-position: center; 
+        background-repeat: no-repeat; 
+  }
+  .my-linear-gradient {
+          background: linear-gradient(to bottom right,#0388bc 20%, #513119 80%); 
+        }
